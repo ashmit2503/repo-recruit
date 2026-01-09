@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-text-primary;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  /* Custom scrollbar for dark theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-background-surface-hover rounded;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-text-muted;
+  }
+}
+
+@layer components {
+  /* Card component base */
+  .card {
+    @apply bg-background-surface border border-border rounded-xl p-6 transition-all duration-200;
+  }
+
+  .card:hover {
+    @apply border-border-hover shadow-glow;
+  }
+
+  /* Button variants */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-200;
+    @apply focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-background;
+    @apply disabled:opacity-50 disabled:pointer-events-none;
+  }
+
+  .btn-primary {
+    @apply btn bg-accent text-white px-6 py-3;
+    @apply hover:bg-accent-hover active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply btn bg-transparent border border-accent text-accent px-6 py-3;
+    @apply hover:bg-accent/10;
+  }
+
+  .btn-ghost {
+    @apply btn bg-transparent text-text-secondary px-4 py-2;
+    @apply hover:bg-white/5 hover:text-text-primary;
+  }
+
+  .btn-sm {
+    @apply px-4 py-2 text-sm;
+  }
+
+  .btn-lg {
+    @apply px-8 py-4 text-lg;
+  }
+
+  /* Input styles */
+  .input {
+    @apply w-full bg-background-surface border border-border rounded-lg px-4 py-3;
+    @apply text-text-primary placeholder:text-text-muted;
+    @apply focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent;
+    @apply transition-all duration-200;
+  }
+
+  .input-error {
+    @apply border-danger focus:border-danger focus:ring-danger;
+  }
+
+  /* Badge styles */
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-md text-sm font-medium;
+  }
+
+  .badge-primary {
+    @apply badge bg-accent/20 text-accent-light;
+  }
+
+  .badge-success {
+    @apply badge bg-success/20 text-success;
+  }
+
+  .badge-warning {
+    @apply badge bg-warning/20 text-warning;
+  }
+
+  .badge-danger {
+    @apply badge bg-danger/20 text-danger;
+  }
+
+  /* Skeleton loading */
+  .skeleton {
+    @apply bg-background-surface-hover rounded animate-pulse;
+  }
+
+  .shimmer {
+    @apply bg-gradient-to-r from-background-surface via-background-surface-hover to-background-surface;
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+}
+
+@layer utilities {
+  /* Score color utilities */
+  .score-low {
+    @apply text-danger;
+  }
+
+  .score-medium {
+    @apply text-warning;
+  }
+
+  .score-good {
+    @apply text-success;
+  }
+
+  .score-excellent {
+    @apply text-accent-light;
+  }
+
+  /* Glow effects */
+  .glow-accent {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+  }
+
+  .glow-success {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+  }
+
+  /* Text gradients */
+  .text-gradient {
+    @apply bg-gradient-to-r from-accent to-accent-light bg-clip-text text-transparent;
+  }
+}

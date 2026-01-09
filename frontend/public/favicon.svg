@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="brand-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background rounded square -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#brand-gradient)"/>
+  
+  <!-- Stylized R + Repository icon -->
+  <!-- Main letter R shape -->
+  <path d="M20 48 L20 16 L32 16 C38 16 42 20 42 26 C42 30 40 33 36 34 L44 48 L38 48 L30 34 L26 34 L26 48 Z M26 22 L26 28 L31 28 C34 28 36 27 36 25 C36 23 34 22 31 22 Z" fill="white"/>
+  
+  <!-- Small arrow/pointer indicating direction/matching -->
+  <path d="M44 18 L50 24 L44 30 L44 26 L40 26 L40 22 L44 22 Z" fill="#22c55e" opacity="0.9"/>
+</svg>

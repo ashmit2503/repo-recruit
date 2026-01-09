@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #6366f1, #0ea5e9);
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .header h1 {
+            color: white;
+            margin: 0;
+        }
+
+        .content {
+            background: #f8fafc;
+            padding: 30px;
+            border-radius: 0 0 8px 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #6366f1;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 20px 0;
+        }
+
+        .features {
+            display: grid;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Welcome to RepoRecruit! 🎉</h1>
+        </div>
+        <div class="content">
+            <p>Hi {{ user.email }},</p>
+            <p>Your email has been verified and your RepoRecruit account is now active!</p>
+
+            <h3>Here's what you can do next:</h3>
+            <div class="features">
+                <div class="feature">✅ Connect your GitHub account</div>
+                <div class="feature">📊 Get your repositories analyzed</div>
+                <div class="feature">🎯 Start matching with jobs</div>
+            </div>
+
+            <a href="{{ login_url }}" class="button">Get Started</a>
+        </div>
+        <div class="footer">
+            <p>&copy; 2024 RepoRecruit. AI-powered developer matching.</p>
+        </div>
+    </div>
+</body>
+
+</html>
